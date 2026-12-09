@@ -1,0 +1,28 @@
+# Environnements virtuels
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+
+# VS Code
+.vscode/
+
+# Donnees generees
+data/images/
+data/tables/
+data/pdfs/
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Modeles
+models/
+.cache/
