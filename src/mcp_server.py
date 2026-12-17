@@ -2,10 +2,13 @@
 from mcp.server.fastmcp import FastMCP
 
 from src import maintenance_db as db
+from src.security import create_approved_ticket
 
 
-# Initialisation du serveur MCP
 mcp = FastMCP("MaintiDoc-Maintenance")
+
+# Identite fictive pour le prototype local.
+LOCAL_USER_ID = "technicien_demo"
 
 
 @mcp.tool()
@@ -13,10 +16,6 @@ def get_equipment_history(equipment_id: str) -> dict:
     """
     Consulte l'historique des interventions
     d'un equipement industriel.
-
-    Args:
-        equipment_id: Identifiant de l'equipement,
-                      par exemple EQ001.
     """
 
     equipment_id = equipment_id.strip().upper()
@@ -43,11 +42,7 @@ def get_equipment_history(equipment_id: str) -> dict:
 @mcp.tool()
 def get_open_tickets(equipment_id: str) -> dict:
     """
-    Consulte les tickets de maintenance ouverts
-    pour un equipement industriel.
-
-    Args:
-        equipment_id: Identifiant de l'equipement.
+    Consulte les tickets de maintenance ouverts.
     """
 
     equipment_id = equipment_id.strip().upper()
@@ -79,14 +74,8 @@ def create_ticket(
     approval_token: str
 ) -> dict:
     """
-    Cree un ticket de maintenance uniquement
-    apres validation humaine autorisee.
-
-    Args:
-        equipment_id: Identifiant de l'equipement.
-        title: Titre du ticket.
-        description: Description du probleme.
-        approval_token: Jeton de validation humaine.
+    Cree un ticket uniquement apres validation humaine.
+    Le jeton doit etre fourni par le backend de confiance.
     """
 
     equipment_id = equipment_id.strip().upper()
@@ -97,25 +86,13 @@ def create_ticket(
             "error": "Equipement introuvable"
         }
 
-    if not title.strip() or not description.strip():
-        return {
-            "success": False,
-            "error": "Titre ou description vide"
-        }
-
-    if not approval_token.strip():
-        return {
-            "success": False,
-            "error": "Validation humaine obligatoire"
-        }
-
-    # La creation reste bloquee jusqu'a
-    # l'implementation du controle des autorisations.
-    return {
-        "success": False,
-        "error": "Service de validation non active",
-        "status": "APPROVAL_REQUIRED"
-    }
+    return create_approved_ticket(
+        user_id=LOCAL_USER_ID,
+        equipment_id=equipment_id,
+        title=title,
+        description=description,
+        approval_token=approval_token
+    )
 
 
 if __name__ == "__main__":
