@@ -1,4 +1,5 @@
 from pathlib import Path
+
 import streamlit as st
 
 from src.agent import DocumentAgent
@@ -6,9 +7,13 @@ from src.config import PDF_DIR, IMAGE_DIR, OLLAMA_MODEL
 from src.vector_store import VectorStore
 from src.ingestion import IngestionPipeline
 from src.rag import MultimodalRAG
+from src.maintenance_ui import render_maintenance_page
 
 
-# Configuration de la page
+# ==================================================
+# CONFIGURATION DE LA PAGE
+# ==================================================
+
 st.set_page_config(
     page_title="MaintiDoc AI",
     page_icon="⚙️",
@@ -17,7 +22,10 @@ st.set_page_config(
 )
 
 
-# Personnalisation visuelle
+# ==================================================
+# PERSONNALISATION VISUELLE
+# ==================================================
+
 st.markdown("""
 <style>
     .block-container {
@@ -47,21 +55,29 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 
-# Chargement des modeles une seule fois
+# ==================================================
+# CHARGEMENT DES MODELES
+# ==================================================
+
 @st.cache_resource
 def load_rag():
     return MultimodalRAG()
 
+
 @st.cache_resource
 def load_agent():
     return DocumentAgent(rag=load_rag())
+
 
 @st.cache_resource
 def load_pipeline():
     return IngestionPipeline()
 
 
-# Statistiques PostgreSQL
+# ==================================================
+# STATISTIQUES POSTGRESQL
+# ==================================================
+
 def get_statistics():
 
     store = VectorStore()
@@ -73,12 +89,18 @@ def get_statistics():
         store.close()
 
 
-# Historique du chatbot
+# ==================================================
+# INITIALISATION DE LA SESSION
+# ==================================================
+
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
 
-# Barre laterale
+# ==================================================
+# BARRE LATERALE
+# ==================================================
+
 with st.sidebar:
 
     st.title("⚙️ MaintiDoc")
@@ -108,11 +130,16 @@ with st.sidebar:
     - CLIP et BLIP
     - Qwen / Ollama
     - LangChain
+    - LangGraph
+    - Model Context Protocol (MCP)
+    - Human-in-the-loop
     """)
 
     st.divider()
 
     st.caption("Exécution locale — CPU")
+
+    st.caption("Mode démonstration")
 
 
 # ==================================================
@@ -154,7 +181,9 @@ if page == "Tableau de bord":
             OLLAMA_MODEL
         )
 
-        st.success("Connexion PostgreSQL opérationnelle.")
+        st.success(
+            "Connexion PostgreSQL opérationnelle."
+        )
 
     except Exception as error:
 
@@ -175,6 +204,15 @@ if page == "Tableau de bord":
             "du texte, des images et des tableaux."
         )
 
+        st.markdown("""
+        - Recherche sémantique
+        - Extraction documentaire
+        - Recherche multimodale
+        - Réponses avec citations
+        - Visualisation des images pertinentes
+        - Sélection des outils avec LangChain
+        """)
+
     with col2:
 
         st.markdown("### Assistant agentique")
@@ -184,7 +222,41 @@ if page == "Tableau de bord":
             "des tickets de maintenance."
         )
 
-        st.info("Module en cours de développement.")
+        st.markdown("""
+        - Consultation des équipements
+        - Historique des interventions via MCP
+        - Consultation des tickets ouverts
+        - Préparation des brouillons avec LangGraph
+        - Validation humaine obligatoire
+        - Création sécurisée des tickets
+        """)
+
+        st.info(
+            "Module MCP et LangGraph intégré."
+        )
+
+    st.divider()
+
+    st.subheader("Architecture technique")
+
+    st.code("""
+    Streamlit
+        |
+        +-- Assistant documentaire
+        |       |
+        |       +-- LangChain
+        |       +-- RAG multimodal
+        |       +-- Ollama / Qwen
+        |       +-- PGVector
+        |
+        +-- Assistant de maintenance
+                |
+                +-- LangGraph
+                +-- Human-in-the-loop
+                +-- Client MCP
+                +-- Serveur MCP
+                +-- PostgreSQL
+    """, language="text")
 
 
 # ==================================================
@@ -318,7 +390,9 @@ elif page == "Documents PDF":
                             pdf
                         )
 
-                    st.success("Indexation terminée.")
+                    st.success(
+                        "Indexation terminée."
+                    )
 
                     st.json(result)
 
@@ -345,13 +419,51 @@ elif page == "Assistant RAG":
 
         st.rerun()
 
-    # Affichage des sources et images
+    # ==============================================
+    # AFFICHAGE DES SOURCES ET IMAGES
+    # ==============================================
+
     def display_details(result):
+
+        # Informations sur les outils LangChain
+
+        selected_tools = result.get(
+            "selected_tools", []
+        )
+
+        if selected_tools:
+
+            with st.expander("Outils agentiques utilisés"):
+
+                st.write(
+                    "Outils sélectionnés :",
+                    selected_tools
+                )
+
+                st.write(
+                    "Outils proposés par le LLM :",
+                    result.get("llm_tools", [])
+                )
+
+                st.write(
+                    "Fallback utilisé :",
+                    result.get("fallback_used", False)
+                )
+
+        # Sources documentaires
 
         with st.expander("Sources documentaires"):
 
+            sources = result.get("sources", [])
+
+            if not sources:
+
+                st.info(
+                    "Aucune source documentaire disponible."
+                )
+
             for index, source in enumerate(
-                result.get("sources", []),
+                sources,
                 start=1
             ):
 
@@ -372,6 +484,8 @@ elif page == "Assistant RAG":
                 st.write(source["content"])
 
                 st.divider()
+
+        # Images pertinentes
 
         with st.expander("Images pertinentes"):
 
@@ -419,7 +533,12 @@ elif page == "Assistant RAG":
                     f"{image['similarity']:.4f}"
                 )
 
-    # Affichage de l'historique
+                st.divider()
+
+    # ==============================================
+    # AFFICHAGE DE L'HISTORIQUE
+    # ==============================================
+
     for message in st.session_state.messages:
 
         with st.chat_message(message["role"]):
@@ -430,7 +549,10 @@ elif page == "Assistant RAG":
 
                 display_details(message["result"])
 
-    # Nouvelle question
+    # ==============================================
+    # TRAITEMENT D'UNE NOUVELLE QUESTION
+    # ==============================================
+
     question = st.chat_input(
         "Posez votre question..."
     )
@@ -450,8 +572,13 @@ elif page == "Assistant RAG":
 
             try:
 
-                with st.spinner("Analyse de la question et sélection des outils..."):
+                with st.spinner(
+                    "Analyse de la question et "
+                    "sélection des outils..."
+                ):
+
                     agent = load_agent()
+
                     result = agent.ask(question)
 
                 st.markdown(result["answer"])
@@ -475,21 +602,4 @@ elif page == "Assistant RAG":
 
 elif page == "Assistant agentique":
 
-    st.title("Assistant de maintenance")
-
-    st.caption("LangGraph et Model Context Protocol")
-
-    st.info(
-        "Cette fonctionnalité sera intégrée "
-        "durant l'étape 3 du projet."
-    )
-
-    st.markdown("""
-    ### Fonctionnalités prévues
-
-    - Consultation de l'historique des équipements.
-    - Recherche des tickets ouverts.
-    - Analyse des informations de maintenance.
-    - Proposition d'un ticket d'intervention.
-    - Validation humaine avant création du ticket.
-    """)
+    render_maintenance_page()
