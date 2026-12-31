@@ -1,0 +1,75 @@
+{
+  "seed": 42,
+  "source": "synthetic",
+  "human_verified": false,
+  "splits": {
+    "train": {
+      "documents": 32,
+      "queries": 192,
+      "examples": 960,
+      "positive": 192,
+      "negative": 768,
+      "document_ids": [
+        "COMPRESSEUR-020",
+        "COMPRESSEUR-006",
+        "COMPRESSEUR-015",
+        "COMPRESSEUR-005",
+        "COMPRESSEUR-010",
+        "COMPRESSEUR-014",
+        "COMPRESSEUR-016",
+        "COMPRESSEUR-019",
+        "COMPRESSEUR-007",
+        "COMPRESSEUR-013",
+        "COMPRESSEUR-018",
+        "COMPRESSEUR-011",
+        "COMPRESSEUR-002",
+        "COMPRESSEUR-012",
+        "COMPRESSEUR-003",
+        "COMPRESSEUR-017",
+        "POMPE-015",
+        "POMPE-009",
+        "POMPE-004",
+        "POMPE-012",
+        "POMPE-011",
+        "POMPE-017",
+        "POMPE-002",
+        "POMPE-013",
+        "POMPE-006",
+        "POMPE-019",
+        "POMPE-003",
+        "POMPE-001",
+        "POMPE-005",
+        "POMPE-010",
+        "POMPE-016",
+        "POMPE-008"
+      ]
+    },
+    "validation": {
+      "documents": 4,
+      "queries": 24,
+      "examples": 120,
+      "positive": 24,
+      "negative": 96,
+      "document_ids": [
+        "COMPRESSEUR-008",
+        "COMPRESSEUR-009",
+        "POMPE-014",
+        "POMPE-020"
+      ]
+    },
+    "test": {
+      "documents": 4,
+      "queries": 24,
+      "examples": 120,
+      "positive": 24,
+      "negative": 96,
+      "document_ids": [
+        "COMPRESSEUR-001",
+        "COMPRESSEUR-004",
+        "POMPE-007",
+        "POMPE-018"
+      ]
+    }
+  },
+  "total_examples": 1200
+}

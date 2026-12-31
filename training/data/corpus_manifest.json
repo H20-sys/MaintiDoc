@@ -1,0 +1,1882 @@
+[
+  {
+    "document_id": "POMPE-001",
+    "filename": "pompe-001.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Pression hydraulique",
+    "topic": "Pression hydraulique",
+    "symptom": "pression instable",
+    "component": "capteur de pression et circuit hydraulique",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-001-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : pression hydraulique."
+      },
+      {
+        "passage_id": "POMPE-001-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : pression instable. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-001-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : capteur de pression et circuit hydraulique. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-001-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a pression hydraulique. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-001-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-002",
+    "filename": "pompe-002.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Cavitation",
+    "topic": "Cavitation",
+    "symptom": "bruit inhabituel",
+    "component": "conditions d'aspiration du fluide",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-002-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : cavitation."
+      },
+      {
+        "passage_id": "POMPE-002-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : bruit inhabituel. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-002-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : conditions d'aspiration du fluide. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-002-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a cavitation. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-002-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-003",
+    "filename": "pompe-003.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Filtration",
+    "topic": "Filtration",
+    "symptom": "contamination du fluide",
+    "component": "etat du filtre hydraulique",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-003-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : filtration."
+      },
+      {
+        "passage_id": "POMPE-003-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : contamination du fluide. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-003-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : etat du filtre hydraulique. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-003-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a filtration. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-003-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-004",
+    "filename": "pompe-004.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Fuites",
+    "topic": "Fuites",
+    "symptom": "presence de fluide au sol",
+    "component": "raccords et joints",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-004-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : fuites."
+      },
+      {
+        "passage_id": "POMPE-004-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : presence de fluide au sol. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-004-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : raccords et joints. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-004-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a fuites. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-004-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-005",
+    "filename": "pompe-005.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Temperature",
+    "topic": "Temperature",
+    "symptom": "echauffement inhabituel",
+    "component": "temperature du fluide",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-005-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : temperature."
+      },
+      {
+        "passage_id": "POMPE-005-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : echauffement inhabituel. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-005-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : temperature du fluide. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-005-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a temperature. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-005-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-006",
+    "filename": "pompe-006.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Debit",
+    "topic": "Debit",
+    "symptom": "diminution du debit",
+    "component": "circuit de circulation",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-006-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : debit."
+      },
+      {
+        "passage_id": "POMPE-006-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : diminution du debit. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-006-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : circuit de circulation. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-006-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a debit. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-006-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-007",
+    "filename": "pompe-007.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Vibrations",
+    "topic": "Vibrations",
+    "symptom": "vibrations excessives",
+    "component": "fixations et alignement",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-007-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : vibrations."
+      },
+      {
+        "passage_id": "POMPE-007-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : vibrations excessives. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-007-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : fixations et alignement. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-007-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a vibrations. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-007-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-008",
+    "filename": "pompe-008.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Lubrification",
+    "topic": "Lubrification",
+    "symptom": "usure mecanique",
+    "component": "qualite du lubrifiant",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-008-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : lubrification."
+      },
+      {
+        "passage_id": "POMPE-008-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : usure mecanique. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-008-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : qualite du lubrifiant. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-008-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a lubrification. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-008-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-009",
+    "filename": "pompe-009.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Reservoir",
+    "topic": "Reservoir",
+    "symptom": "niveau de fluide anormal",
+    "component": "reservoir hydraulique",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-009-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : reservoir."
+      },
+      {
+        "passage_id": "POMPE-009-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : niveau de fluide anormal. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-009-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : reservoir hydraulique. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-009-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a reservoir. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-009-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-010",
+    "filename": "pompe-010.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Soupape",
+    "topic": "Soupape",
+    "symptom": "variation de pression",
+    "component": "soupape de regulation",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-010-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : soupape."
+      },
+      {
+        "passage_id": "POMPE-010-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : variation de pression. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-010-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : soupape de regulation. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-010-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a soupape. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-010-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-011",
+    "filename": "pompe-011.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Joints",
+    "topic": "Joints",
+    "symptom": "perte d'etancheite",
+    "component": "joints hydrauliques",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-011-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : joints."
+      },
+      {
+        "passage_id": "POMPE-011-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : perte d'etancheite. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-011-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : joints hydrauliques. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-011-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a joints. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-011-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-012",
+    "filename": "pompe-012.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Moteur",
+    "topic": "Moteur",
+    "symptom": "fonctionnement irregulier",
+    "component": "moteur d'entrainement",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-012-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : moteur."
+      },
+      {
+        "passage_id": "POMPE-012-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : fonctionnement irregulier. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-012-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : moteur d'entrainement. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-012-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a moteur. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-012-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-013",
+    "filename": "pompe-013.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Flexibles",
+    "topic": "Flexibles",
+    "symptom": "degradation visible",
+    "component": "flexibles hydrauliques",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-013-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : flexibles."
+      },
+      {
+        "passage_id": "POMPE-013-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : degradation visible. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-013-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : flexibles hydrauliques. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-013-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a flexibles. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-013-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-014",
+    "filename": "pompe-014.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Capteurs",
+    "topic": "Capteurs",
+    "symptom": "mesure incoherente",
+    "component": "capteurs du circuit",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-014-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : capteurs."
+      },
+      {
+        "passage_id": "POMPE-014-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : mesure incoherente. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-014-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : capteurs du circuit. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-014-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a capteurs. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-014-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-015",
+    "filename": "pompe-015.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Alignement",
+    "topic": "Alignement",
+    "symptom": "bruit mecanique",
+    "component": "alignement des composants",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-015-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : alignement."
+      },
+      {
+        "passage_id": "POMPE-015-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : bruit mecanique. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-015-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : alignement des composants. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-015-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a alignement. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-015-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-016",
+    "filename": "pompe-016.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Contamination",
+    "topic": "Contamination",
+    "symptom": "particules dans le fluide",
+    "component": "proprete du circuit",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-016-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : contamination."
+      },
+      {
+        "passage_id": "POMPE-016-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : particules dans le fluide. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-016-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : proprete du circuit. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-016-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a contamination. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-016-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-017",
+    "filename": "pompe-017.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Maintenance preventive",
+    "topic": "Maintenance preventive",
+    "symptom": "inspection planifiee",
+    "component": "historique des interventions",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-017-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : maintenance preventive."
+      },
+      {
+        "passage_id": "POMPE-017-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : inspection planifiee. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-017-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : historique des interventions. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-017-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a maintenance preventive. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-017-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-018",
+    "filename": "pompe-018.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Maintenance corrective",
+    "topic": "Maintenance corrective",
+    "symptom": "defaut signale",
+    "component": "rapport de diagnostic",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-018-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : maintenance corrective."
+      },
+      {
+        "passage_id": "POMPE-018-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : defaut signale. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-018-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : rapport de diagnostic. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-018-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a maintenance corrective. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-018-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-019",
+    "filename": "pompe-019.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Securite",
+    "topic": "Securite",
+    "symptom": "condition de travail dangereuse",
+    "component": "procedures de consignation",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-019-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : securite."
+      },
+      {
+        "passage_id": "POMPE-019-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : condition de travail dangereuse. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-019-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : procedures de consignation. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-019-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a securite. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-019-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "POMPE-020",
+    "filename": "pompe-020.pdf",
+    "family": "pompe",
+    "equipment_id": "EQ001",
+    "title": "Pompe hydraulique - Historique",
+    "topic": "Historique",
+    "symptom": "panne recurrente",
+    "component": "tickets et interventions precedentes",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "POMPE-020-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le pompe hydraulique identifie par EQ001. Le sujet traite de : historique."
+      },
+      {
+        "passage_id": "POMPE-020-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : panne recurrente. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "POMPE-020-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : tickets et interventions precedentes. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "POMPE-020-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a historique. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "POMPE-020-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-001",
+    "filename": "compresseur-001.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Pression",
+    "topic": "Pression",
+    "symptom": "pression de sortie instable",
+    "component": "capteur de pression",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-001-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : pression."
+      },
+      {
+        "passage_id": "COMPRESSEUR-001-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : pression de sortie instable. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-001-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : capteur de pression. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-001-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a pression. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-001-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-002",
+    "filename": "compresseur-002.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Vibrations",
+    "topic": "Vibrations",
+    "symptom": "vibrations inhabituelles",
+    "component": "fixations et roulements",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-002-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : vibrations."
+      },
+      {
+        "passage_id": "COMPRESSEUR-002-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : vibrations inhabituelles. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-002-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : fixations et roulements. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-002-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a vibrations. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-002-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-003",
+    "filename": "compresseur-003.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Lubrification",
+    "topic": "Lubrification",
+    "symptom": "niveau d'huile anormal",
+    "component": "circuit de lubrification",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-003-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : lubrification."
+      },
+      {
+        "passage_id": "COMPRESSEUR-003-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : niveau d'huile anormal. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-003-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : circuit de lubrification. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-003-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a lubrification. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-003-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-004",
+    "filename": "compresseur-004.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Refroidissement",
+    "topic": "Refroidissement",
+    "symptom": "temperature excessive",
+    "component": "systeme de refroidissement",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-004-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : refroidissement."
+      },
+      {
+        "passage_id": "COMPRESSEUR-004-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : temperature excessive. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-004-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : systeme de refroidissement. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-004-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a refroidissement. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-004-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-005",
+    "filename": "compresseur-005.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Filtre a air",
+    "topic": "Filtre a air",
+    "symptom": "restriction du debit d'air",
+    "component": "filtre d'admission",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-005-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : filtre a air."
+      },
+      {
+        "passage_id": "COMPRESSEUR-005-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : restriction du debit d'air. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-005-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : filtre d'admission. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-005-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a filtre a air. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-005-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-006",
+    "filename": "compresseur-006.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Fuites d'air",
+    "topic": "Fuites d'air",
+    "symptom": "perte de pression",
+    "component": "raccords pneumatiques",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-006-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : fuites d'air."
+      },
+      {
+        "passage_id": "COMPRESSEUR-006-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : perte de pression. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-006-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : raccords pneumatiques. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-006-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a fuites d'air. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-006-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-007",
+    "filename": "compresseur-007.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Condensation",
+    "topic": "Condensation",
+    "symptom": "presence d'humidite",
+    "component": "systeme de separation des condensats",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-007-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : condensation."
+      },
+      {
+        "passage_id": "COMPRESSEUR-007-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : presence d'humidite. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-007-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : systeme de separation des condensats. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-007-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a condensation. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-007-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-008",
+    "filename": "compresseur-008.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Moteur",
+    "topic": "Moteur",
+    "symptom": "fonctionnement irregulier",
+    "component": "moteur electrique",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-008-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : moteur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-008-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : fonctionnement irregulier. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-008-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : moteur electrique. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-008-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a moteur. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-008-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-009",
+    "filename": "compresseur-009.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Courroie",
+    "topic": "Courroie",
+    "symptom": "bruit de transmission",
+    "component": "courroie et transmission",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-009-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : courroie."
+      },
+      {
+        "passage_id": "COMPRESSEUR-009-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : bruit de transmission. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-009-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : courroie et transmission. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-009-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a courroie. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-009-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-010",
+    "filename": "compresseur-010.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Roulements",
+    "topic": "Roulements",
+    "symptom": "bruit mecanique",
+    "component": "roulements",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-010-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : roulements."
+      },
+      {
+        "passage_id": "COMPRESSEUR-010-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : bruit mecanique. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-010-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : roulements. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-010-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a roulements. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-010-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-011",
+    "filename": "compresseur-011.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Ventilation",
+    "topic": "Ventilation",
+    "symptom": "echauffement du carter",
+    "component": "systeme de ventilation",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-011-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : ventilation."
+      },
+      {
+        "passage_id": "COMPRESSEUR-011-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : echauffement du carter. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-011-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : systeme de ventilation. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-011-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a ventilation. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-011-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-012",
+    "filename": "compresseur-012.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Capteurs",
+    "topic": "Capteurs",
+    "symptom": "mesure incoherente",
+    "component": "instrumentation",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-012-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : capteurs."
+      },
+      {
+        "passage_id": "COMPRESSEUR-012-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : mesure incoherente. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-012-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : instrumentation. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-012-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a capteurs. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-012-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-013",
+    "filename": "compresseur-013.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Soupape",
+    "topic": "Soupape",
+    "symptom": "regulation anormale",
+    "component": "systeme de regulation",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-013-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : soupape."
+      },
+      {
+        "passage_id": "COMPRESSEUR-013-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : regulation anormale. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-013-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : systeme de regulation. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-013-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a soupape. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-013-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-014",
+    "filename": "compresseur-014.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Consommation",
+    "topic": "Consommation",
+    "symptom": "consommation energetique elevee",
+    "component": "historique energetique",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-014-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : consommation."
+      },
+      {
+        "passage_id": "COMPRESSEUR-014-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : consommation energetique elevee. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-014-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : historique energetique. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-014-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a consommation. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-014-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-015",
+    "filename": "compresseur-015.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Debit",
+    "topic": "Debit",
+    "symptom": "production d'air insuffisante",
+    "component": "circuit pneumatique",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-015-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : debit."
+      },
+      {
+        "passage_id": "COMPRESSEUR-015-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : production d'air insuffisante. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-015-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : circuit pneumatique. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-015-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a debit. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-015-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-016",
+    "filename": "compresseur-016.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Separateur",
+    "topic": "Separateur",
+    "symptom": "presence d'huile dans l'air",
+    "component": "systeme de separation",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-016-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : separateur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-016-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : presence d'huile dans l'air. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-016-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : systeme de separation. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-016-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a separateur. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-016-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-017",
+    "filename": "compresseur-017.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Maintenance preventive",
+    "topic": "Maintenance preventive",
+    "symptom": "inspection planifiee",
+    "component": "plan de maintenance",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-017-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : maintenance preventive."
+      },
+      {
+        "passage_id": "COMPRESSEUR-017-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : inspection planifiee. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-017-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : plan de maintenance. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-017-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a maintenance preventive. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-017-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-018",
+    "filename": "compresseur-018.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Maintenance corrective",
+    "topic": "Maintenance corrective",
+    "symptom": "defaut signale",
+    "component": "rapport de diagnostic",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-018-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : maintenance corrective."
+      },
+      {
+        "passage_id": "COMPRESSEUR-018-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : defaut signale. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-018-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : rapport de diagnostic. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-018-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a maintenance corrective. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-018-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-019",
+    "filename": "compresseur-019.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Securite",
+    "topic": "Securite",
+    "symptom": "risque lie a la pression",
+    "component": "procedures de consignation",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-019-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : securite."
+      },
+      {
+        "passage_id": "COMPRESSEUR-019-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : risque lie a la pression. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-019-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : procedures de consignation. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-019-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a securite. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-019-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  },
+  {
+    "document_id": "COMPRESSEUR-020",
+    "filename": "compresseur-020.pdf",
+    "family": "compresseur",
+    "equipment_id": "EQ002",
+    "title": "Compresseur industriel - Historique",
+    "topic": "Historique",
+    "symptom": "incident recurrent",
+    "component": "tickets et interventions precedentes",
+    "source_type": "synthetic",
+    "version": "1.0",
+    "language": "fr",
+    "access_level": "technician",
+    "human_verified": false,
+    "passages": [
+      {
+        "passage_id": "COMPRESSEUR-020-1",
+        "page": 1,
+        "section": "Contexte technique",
+        "text": "Cette fiche pedagogique concerne le compresseur industriel identifie par EQ002. Le sujet traite de : historique."
+      },
+      {
+        "passage_id": "COMPRESSEUR-020-2",
+        "page": 1,
+        "section": "Symptomes observes",
+        "text": "Le scenario simule concerne le symptome suivant : incident recurrent. Cette observation ne constitue pas une confirmation de panne."
+      },
+      {
+        "passage_id": "COMPRESSEUR-020-3",
+        "page": 1,
+        "section": "Diagnostic preliminaire",
+        "text": "Le technicien doit examiner les informations disponibles concernant : tickets et interventions precedentes. Les mesures doivent etre comparees aux specifications officielles du constructeur."
+      },
+      {
+        "passage_id": "COMPRESSEUR-020-4",
+        "page": 1,
+        "section": "Maintenance",
+        "text": "Consulter les interventions precedentes relatives a historique. Documenter les observations et demander une evaluation par un technicien habilite avant toute intervention."
+      },
+      {
+        "passage_id": "COMPRESSEUR-020-5",
+        "page": 1,
+        "section": "Securite et tracabilite",
+        "text": "Respecter les procedures de securite et de consignation applicables. Aucune intervention physique ne doit etre declenchee automatiquement. La creation d'un ticket exige une validation humaine."
+      }
+    ]
+  }
+]
